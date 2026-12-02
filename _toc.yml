@@ -70,3 +70,5 @@ parts:
         sections:
           - file: Lectures/11-Mapper/11_student
             title: "Jupyter Notebook"
+      - file: Lectures/12-MultiParam/index
+        title: "Day 12 (02/12)"

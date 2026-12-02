@@ -6,5 +6,5 @@ This lecture covers Reeb and Mapper graphs
 - **Slides:** [Lecture 11 slides pdf](11.pdf)
 - **Notebook:** [Lecture 11 Jupyter notebook](11_student.ipynb)
 - **Data:** [Mapper Point Cloud](MapperExampleCloud.txt)
-- **Annotated slides:** Posted after class
+- **Annotated slides:** [Lecture 11 annotated slides](11Annotated.pdf)
 <!-- - **Files for class:** download the notebook from this page before class. -->
